@@ -1,0 +1,13 @@
+Seerr       5055
+Prowlarr    9696
+Profilarr   6868
+Bazarr      6767
+Sonarr      8989
+Radarr      7878
+qBittorrent 8080 (WebUI), peer 6881 TCP/UDP
+qui         7476
+SABnzbd     8085 (host -> container 8080)
+Unpackerr   no UI (newer releases also include a Web UI; this Compose does not publish it)
+Wizarr      5690
+Plex        32400
+Jellyfin    8096
